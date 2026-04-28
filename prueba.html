@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TV Collection — Needus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- TOP UTILITY BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar__inner">
+                <span class="top-bar__message">Welcome to Needus &amp; Get the best product</span>
+                <div class="top-bar__controls">
+                    <span class="top-bar__control">ENG ▾</span>
+                    <span class="top-bar__control">USD ▾</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN HEADER -->
+    <header class="site-header">
+        <div class="container">
+            <div class="site-header__inner">
+                <a href="/" class="site-logo">Needus<span class="site-logo__dot">.</span></a>
+
+                <search class="site-search">
+                    <input class="site-search__input" type="search" placeholder="Search Products" />
+                    <select class="site-search__select">
+                        <option>All Categories</option>
+                    </select>
+                    <button type="button" class="site-search__btn" aria-label="Buscar">🔍</button>
+                </search>
+
+                <nav class="header-actions" aria-label="Acciones de usuario">
+                    <a class="header-actions__link" href="#">Login</a>
+                    <span class="header-actions__divider" aria-hidden="true">|</span>
+                    <a class="header-actions__link" href="#">Signup</a>
+                    <a class="header-actions__icon header-actions__icon--wishlist" href="#" aria-label="Lista de deseos">♡</a>
+                    <a class="header-actions__icon header-actions__icon--cart" href="#" aria-label="Carrito de compras">
+                        🛒 <span class="header-actions__badge">8</span>
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- CATEGORY NAV -->
+    <nav class="category-nav" aria-label="Navegación principal">
+        <div class="container">
+            <div class="category-nav__inner">
+                <a href="#" class="category-nav__all">☰ All Categories ▾</a>
+                <ul class="category-nav__menu" role="list">
+                    <li class="category-nav__item"><a class="category-nav__link" href="#">HOME ▾</a></li>
+                    <li class="category-nav__item"><a class="category-nav__link" href="#">ABOUT ▾</a></li>
+                    <li class="category-nav__item"><a class="category-nav__link category-nav__link--active" href="#">PRODUCT ▾</a></li>
+                    <li class="category-nav__item"><a class="category-nav__link" href="#">PAGES ▾</a></li>
+                    <li class="category-nav__item"><a class="category-nav__link" href="#">CONTACT ▾</a></li>
+                    <li class="category-nav__item"><a class="category-nav__link" href="#">BLOG ▾</a></li>
+                </ul>
+                <address class="category-nav__contact">
+                    <span class="category-nav__contact-icon" aria-hidden="true">📞</span>
+                    <div class="category-nav__contact-info">
+                        <p class="category-nav__contact-label">CONTACT US 24/7</p>
+                        <a class="category-nav__contact-number" href="tel:+12012987481">+12012987481</a>
+                    </div>
+                </address>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- PAGE HEADER / BREADCRUMB BANNER -->
+        <section class="page-banner" aria-label="Encabezado de página">
+            <div class="container">
+                <h1 class="page-banner__title">TV COLLECTION</h1>
+                <nav class="page-banner__breadcrumb" aria-label="Breadcrumb">
+                    <ol class="breadcrumb" role="list">
+                        <li class="breadcrumb__item"><a class="breadcrumb__link" href="#">HOME</a></li>
+                        <li class="breadcrumb__item breadcrumb__item--separator" aria-hidden="true">/</li>
+                        <li class="breadcrumb__item"><a class="breadcrumb__link" href="#">PRODUCT</a></li>
+                        <li class="breadcrumb__item breadcrumb__item--separator" aria-hidden="true">/</li>
+                        <li class="breadcrumb__item breadcrumb__item--current" aria-current="page">TV COLLECTION</li>
+                    </ol>
+                </nav>
+            </div>
+        </section>
+
+        <!-- PRODUCT DETAIL -->
+        <section class="product-section" aria-label="Detalle del producto">
+            <div class="container">
+                <div class="product-layout">
+
+                    <!-- Thumbnails -->
+                    <aside class="product-thumbnails" aria-label="Imágenes del producto">
+                        <button class="product-thumb product-thumb--active" aria-label="Vista 1" aria-pressed="true">
+                            <img src="image/images.jpeg" alt="Vista frontal del televisor LG C2 42" />
+                        </button>
+                        <button class="product-thumb" aria-label="Vista 2" aria-pressed="false">
+                            <img src="image/images.jpeg" alt="Vista lateral izquierda del televisor LG C2 42" />
+                        </button>
+                        <button class="product-thumb" aria-label="Vista 3" aria-pressed="false">
+                            <img src="image/images.jpeg" alt="Vista trasera del televisor LG C2 42" />
+                        </button>
+                        <button class="product-thumb" aria-label="Vista 4" aria-pressed="false">
+                            <img src="image/images.jpeg" alt="Vista de puertos del televisor LG C2 42" />
+                        </button>
+                    </aside>
+
+                    <!-- Main Image -->
+                    <figure class="product-main-image">
+                        <img src="image/images.jpeg" alt="LG C2 42 pulgadas Smart OLED Evo TV en vista frontal" />
+                        <figcaption class="product-main-image__caption">*LG C2 42 (106cm) 4K Smart OLED evo TV</figcaption>
+                    </figure>
+
+                    <!-- Product Info -->
+                    <section class="product-info" aria-label="Información del producto">
+                        <dl class="product-info__meta-list">
+                            <div class="product-info__meta">
+                                <dt class="product-info__meta-label">Brand:</dt>
+                                <dd class="product-info__meta-value"><strong>LG</strong></dd>
+                            </div>
+                            <div class="product-info__meta">
+                                <dt class="product-info__meta-label">Model:</dt>
+                                <dd class="product-info__meta-value"><strong>OLED42C2PSA</strong></dd>
+                            </div>
+                        </dl>
+
+                        <p class="product-info__availability">
+                            Availability: <span class="product-info__stock product-info__stock--available">Only 2 in Stock</span>
+                        </p>
+
+                        <h2 class="product-info__title">
+                            LG C2 42 (106CM) 4K SMART OLED EVO TV | WEBOS | CINEMA HDR
+                        </h2>
+
+                        <div class="product-info__stars" role="img" aria-label="Calificación: 4 de 5 estrellas">★★★★☆</div>
+
+                        <ul class="product-info__features" aria-label="Características del producto">
+                            <li class="product-info__feature">a9 Gen5 AI Processor with AI Picture Pro &amp; AI 4K Upscaling</li>
+                            <li class="product-info__feature">Pixel Dimming, Perfect Black, 100% Color Fidelity &amp; Color Volume</li>
+                            <li class="product-info__feature">Hands-free Voice Control, Always Ready</li>
+                            <li class="product-info__feature">Dolby Vision IQ with Precision Detail, Dolby Atmos, Filmmaker Mode</li>
+                            <li class="product-info__feature">Eye Comfort Display: Low-Blue Light, Flicker-Free</li>
+                        </ul>
+
+                        <!-- Size options -->
+                        <fieldset class="product-info__sizes">
+                            <legend class="sr-only">Seleccionar tamaño</legend>
+                            <button class="product-info__size-btn product-info__size-btn--active" aria-pressed="true">106 cm (42)</button>
+                            <button class="product-info__size-btn" aria-pressed="false">121 cm (48)</button>
+                            <button class="product-info__size-btn" aria-pressed="false">139 cm (55)</button>
+                            <button class="product-info__size-btn" aria-pressed="false">164 cm (65)</button>
+                            <button class="product-info__size-btn" aria-pressed="false">195 cm (77)</button>
+                            <button class="product-info__size-btn" aria-pressed="false">210 cm (83)</button>
+                        </fieldset>
+
+                        <!-- Price -->
+                        <div class="product-info__price-block">
+                            <p class="product-info__price-label">USD Incl. of all taxes:</p>
+                            <div class="product-info__price-row">
+                                <span class="product-info__price-current">$600.72</span>
+                                <s class="product-info__price-original" aria-label="Precio original: $800.00">$800.00</s>
+                            </div>
+                        </div>
+
+                        <!-- Cart controls -->
+                        <div class="product-info__cart-row">
+                            <div class="qty-control" role="group" aria-label="Cantidad">
+                                <button class="qty-control__btn" aria-label="Disminuir cantidad">−</button>
+                                <input class="qty-control__input" type="number" value="1" min="1" aria-label="Cantidad" />
+                                <button class="qty-control__btn" aria-label="Aumentar cantidad">+</button>
+                            </div>
+                            <button class="btn btn--primary">Buy Now</button>
+                            <button class="btn btn--secondary">Add to Cart</button>
+                        </div>
+                    </section>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODUCT TABS -->
+        <section class="product-tabs" aria-label="Información adicional del producto">
+            <div class="container">
+                <nav class="product-tabs__nav" role="tablist" aria-label="Pestañas del producto">
+                    <button class="product-tabs__btn product-tabs__btn--active" role="tab" aria-selected="true" aria-controls="tab-description" id="btn-description">Description</button>
+                    <button class="product-tabs__btn" role="tab" aria-selected="false" aria-controls="tab-specification" id="btn-specification">Specification</button>
+                    <button class="product-tabs__btn" role="tab" aria-selected="false" aria-controls="tab-reviews" id="btn-reviews">Reviews</button>
+                </nav>
+                <div class="product-tabs__content" id="tab-description" role="tabpanel" aria-labelledby="btn-description">
+                    <p>
+                        The LG C2 42 (106cm) 4K Smart OLED evo TV is the best all-around OLED TV we've tested. Although
+                        all OLEDs deliver similar fantastic picture quality, this one stands out for its value because it
+                        has many gaming-oriented features that are great for gamers.
+                    </p>
+                    <p>
+                        *Only 65Z2 is shown in the image for example purposes. All 2022 LG OLED models feature
+                        eco-friendly packaging.<br />
+                        **65C2 Stand model is at a minimum 39% lighter than the C1 series.<br />
+                        ***The 'Reducing CO2' footprint label applies to 65C2 only. All other C2 models feature a 'CO2
+                        Measured' label.<br />
+                        ****UL ECV certification based on TV frame and back cover. Percentage of recycled content varies
+                        by model and size. <a href="#">More...</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- RELATED PRODUCTS -->
+        <section class="related-products" aria-label="Productos relacionados">
+            <div class="container">
+                <h2 class="related-products__title">Related Products</h2>
+                <ul class="product-grid" role="list">
+
+                    <li class="product-grid__item">
+                        <article class="product-card">
+                            <div class="product-card__media">
+                                <span class="product-card__badge product-card__badge--new">NEW</span>
+                                <button class="product-card__wishlist" aria-label="Añadir Sony BRAVIA a lista de deseos">♡</button>
+                                <button class="product-card__quickview" aria-label="Vista rápida de Sony BRAVIA">Quick View</button>
+                                <button class="product-card__expand" aria-label="Expandir imagen de Sony BRAVIA">⤡</button>
+                                <img src="image/images.jpeg" alt="Sony BRAVIA XR Android TV" />
+                            </div>
+                            <footer class="product-card__actions">
+                                <button class="product-card__add-btn">🛒 Add to cart</button>
+                            </footer>
+                            <div class="product-card__body">
+                                <h3 class="product-card__name">Sony BRAVIA XR Android Tv</h3>
+                                <div class="product-card__pricing">
+                                    <span class="product-card__price">$800.22</span>
+                                    <s class="product-card__price-original" aria-label="Precio original: $1000.00">$1000.00</s>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="product-grid__item">
+                        <article class="product-card">
+                            <div class="product-card__media">
+                                <span class="product-card__badge product-card__badge--sale">-10%</span>
+                                <button class="product-card__wishlist" aria-label="Añadir Mi P1 a lista de deseos">♡</button>
+                                <img src="image/images.jpeg" alt="Mi P1 Smart Android HD TV" />
+                            </div>
+                            <footer class="product-card__actions">
+                                <button class="product-card__add-btn">🛒 Add to cart</button>
+                            </footer>
+                            <div class="product-card__body">
+                                <h3 class="product-card__name">Mi P1 Smart Android HD TV</h3>
+                                <div class="product-card__pricing">
+                                    <span class="product-card__price">$400.00</span>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="product-grid__item">
+                        <article class="product-card">
+                            <div class="product-card__media">
+                                <span class="product-card__badge product-card__badge--hot">HOT</span>
+                                <button class="product-card__wishlist" aria-label="Añadir Konka OLED a lista de deseos">♡</button>
+                                <img src="image/images.jpeg" alt="Konka OLED Android TV" />
+                            </div>
+                            <footer class="product-card__actions">
+                                <button class="product-card__add-btn">🛒 Add to cart</button>
+                            </footer>
+                            <div class="product-card__body">
+                                <h3 class="product-card__name">Konka OLED Android Tv</h3>
+                                <div class="product-card__pricing">
+                                    <span class="product-card__price">$700.00</span>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="product-grid__item">
+                        <article class="product-card">
+                            <div class="product-card__media">
+                                <span class="product-card__badge product-card__badge--warranty">2 Years Warranty</span>
+                                <button class="product-card__wishlist" aria-label="Añadir TCL Roku a lista de deseos">♡</button>
+                                <img src="image/images.jpeg" alt="TCL Roku Android TV" />
+                            </div>
+                            <footer class="product-card__actions">
+                                <button class="product-card__add-btn product-card__add-btn--disabled" disabled aria-disabled="true">🛒 Out of Stock</button>
+                            </footer>
+                            <div class="product-card__body">
+                                <h3 class="product-card__name">TCL Roku Android Tv</h3>
+                                <div class="product-card__pricing">
+                                    <span class="product-card__price">$800.00</span>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                </ul>
+            </div>
+        </section>
+
+        <!-- NEWSLETTER -->
+        <section class="newsletter" aria-label="Suscripción al boletín">
+            <div class="container">
+                <div class="newsletter__inner">
+                    <div class="newsletter__text">
+                        <span class="newsletter__icon" aria-hidden="true">📧</span>
+                        <div class="newsletter__copy">
+                            <h3 class="newsletter__heading">Join our newsletter and get offers</h3>
+                            <p class="newsletter__subheading">Sign up our newsletter</p>
+                        </div>
+                    </div>
+                    <div class="newsletter__form">
+                        <label class="sr-only" for="newsletter-email">Correo electrónico</label>
+                        <input class="newsletter__input" type="email" id="newsletter-email" placeholder="Enter your email" />
+                        <button class="newsletter__btn" type="button">SUBSCRIBE</button>
+                    </div>
+                    <p class="newsletter__brand" aria-label="Patrocinado por FUJIFILM">FUJIFILM</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="site-footer__grid">
+
+                <div class="site-footer__col">
+                    <h3 class="site-footer__col-title">ABOUT US</h3>
+                    <p class="site-footer__about-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris aliquet
+                        lacinia nulla ut amet. Quisque ultrices et tortor nec laoreet.</p>
+                    <nav class="site-footer__social" aria-label="Redes sociales">
+                        <a class="site-footer__social-link" href="#" aria-label="Facebook">f</a>
+                        <a class="site-footer__social-link" href="#" aria-label="Twitter / X">W</a>
+                        <a class="site-footer__social-link" href="#" aria-label="LinkedIn">in</a>
+                        <a class="site-footer__social-link" href="#" aria-label="Google">G</a>
+                        <a class="site-footer__social-link" href="#" aria-label="YouTube">▶</a>
+                    </nav>
+                </div>
+
+                <div class="site-footer__col">
+                    <h3 class="site-footer__col-title">INFORMATION</h3>
+                    <ul class="site-footer__links" role="list">
+                        <li><a class="site-footer__link" href="#">About</a></li>
+                        <li><a class="site-footer__link" href="#">Delivery Information</a></li>
+                        <li><a class="site-footer__link" href="#">Privacy Policy</a></li>
+                        <li><a class="site-footer__link" href="#">Sales</a></li>
+                        <li><a class="site-footer__link" href="#">Terms &amp; Conditions</a></li>
+                        <li><a class="site-footer__link" href="#">EMI Payment</a></li>
+                    </ul>
+                </div>
+
+                <div class="site-footer__col">
+                    <h3 class="site-footer__col-title">ACCOUNT</h3>
+                    <ul class="site-footer__links" role="list">
+                        <li><a class="site-footer__link" href="#">My Account</a></li>
+                        <li><a class="site-footer__link" href="#">My Orders</a></li>
+                        <li><a class="site-footer__link" href="#">Returns</a></li>
+                        <li><a class="site-footer__link" href="#">Wishlist</a></li>
+                        <li><a class="site-footer__link" href="#">Account Details</a></li>
+                    </ul>
+                </div>
+
+                <div class="site-footer__col">
+                    <h3 class="site-footer__col-title">STORE</h3>
+                    <ul class="site-footer__links" role="list">
+                        <li><a class="site-footer__link" href="#">Affiliate</a></li>
+                        <li><a class="site-footer__link" href="#">Discounts</a></li>
+                        <li><a class="site-footer__link" href="#">Sale</a></li>
+                        <li><a class="site-footer__link" href="#">Contact</a></li>
+                        <li><a class="site-footer__link" href="#">All Collections</a></li>
+                    </ul>
+                </div>
+
+                <address class="site-footer__col">
+                    <h3 class="site-footer__col-title">CONTACT US</h3>
+                    <p class="site-footer__contact-text">If you have any query, please contact us</p>
+                    <a class="site-footer__email" href="mailto:needus24@gmail.com">needus24@gmail.com</a>
+                    <p class="site-footer__contact-item">📍 California, USA</p>
+                    <p class="site-footer__contact-item">📞 <a href="tel:+12012987481">+12012987481</a></p>
+                </address>
+
+            </div>
+
+            <div class="site-footer__bottom">
+                <div class="site-footer__payments">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/330px-Mastercard-logo.svg.png"
+                        alt="Mastercard" />
+                    <img src="https://e7.pngegg.com/pngimages/327/725/png-clipart-logo-paypal-europe-services-ltd-graphics-brand-paypal-blue-angle.png"
+                        alt="PayPal" />
+                </div>
+                <small class="site-footer__copyright">Todos los derechos reservados para QUISPE RONNY</small>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
