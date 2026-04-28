@@ -1,105 +1,133 @@
 /* =============================================
    CSS CUSTOM PROPERTIES
+   =============================================
+   SISTEMA DE DISEÑO — FUENTE ÚNICA DE VERDAD
+   Todos los colores, fuentes y valores de UI
+   se definen aquí. No uses valores hardcodeados
+   fuera de este bloque.
    ============================================= */
 :root {
 
-    /* --- Paleta base --- */
-    --black: #1a1a1a;
-    --white: #ffffff;
-    --orange: #e8470a;
-    --orange-hover: #c73d09;
-    --orange-light: rgba(232, 71, 10, 0.05);
+    /* ─── PALETA PRIMITIVA ─────────────────────
+       Valores base. No los uses directamente
+       en componentes; usa los tokens semánticos.
+    ─────────────────────────────────────────── */
+    --primitive-black:       #1a1a1a;
+    --primitive-white:       #ffffff;
+    --primitive-orange:      #e8470a;
+    --primitive-orange-dark: #c73d09;
+    --primitive-orange-faint:rgba(232, 71, 10, 0.06);
+    --primitive-blue:        #0073cf;
 
-    /* --- Grises --- */
-    --gray-50: #f9f9f9;
-    --gray-100: #f2f2f2;
-    --gray-200: #e5e5e5;
-    --gray-300: #d0d0d0;
-    --gray-400: #a8a8a8;
-    --gray-500: #777777;
-    --gray-600: #555555;
-    --gray-700: #444444;
-    --gray-800: #333333;
-    --gray-900: #1a1a1a;
+    --primitive-gray-50:  #f9f9f9;
+    --primitive-gray-100: #f2f2f2;
+    --primitive-gray-200: #e5e5e5;
+    --primitive-gray-300: #d0d0d0;
+    --primitive-gray-400: #a8a8a8;
+    --primitive-gray-500: #777777;
+    --primitive-gray-600: #555555;
+    --primitive-gray-700: #444444;
+    --primitive-gray-800: #333333;
+    --primitive-gray-900: #1a1a1a;
 
-    /* --- Semánticos --- */
-    --color-star: #f5a623;
-    --color-success: #28a745;
-    --color-info: #0073cf;
+    /* Overlays sobre oscuro */
+    --primitive-white-8:  rgba(255, 255, 255, 0.08);
+    --primitive-white-12: rgba(255, 255, 255, 0.12);
+    --primitive-white-90: rgba(255, 255, 255, 0.90);
 
-    /* --- Backgrounds --- */
-    --bg-body: var(--gray-50);
-    --bg-page: var(--white);
-    --bg-subtle: var(--gray-100);
-    --bg-muted: var(--gray-200);
-    --bg-top-bar: var(--gray-800);
-    --bg-nav: #000000;
-    --bg-nav-accent: var(--orange);
-    --bg-footer: #1c1c1c;
-    --bg-newsletter: #a8a8a8;
-
-    /* --- Texto --- */
-    --text-primary: var(--gray-900);
-    --text-secondary: var(--gray-600);
-    --text-muted: var(--gray-500);
-    --text-light: var(--gray-400);
-    --text-inverted: var(--white);
-    --text-accent: var(--orange);
-    --text-in-stock: var(--orange);
-    --text-nav: var(--white);
-    --text-top-bar: var(--gray-300);
-    --text-footer: var(--gray-400);
-    --text-footer-heading: var(--white);
-
-    /* --- Bordes --- */
-    --border-default: var(--gray-200);
-    --border-input: var(--gray-300);
-    --border-active: var(--orange);
-    --border-card: var(--gray-200);
-    --border-footer: rgba(255, 255, 255, 0.08);
-    --border-social: rgba(255, 255, 255, 0.12);
-
-    /* --- Botones --- */
-    --btn-primary-bg: var(--orange);
-    --btn-primary-color: var(--white);
-    --btn-secondary-bg: transparent;
-    --btn-secondary-color: var(--orange);
-    --btn-secondary-border: var(--orange);
-    --btn-disabled-bg: var(--gray-200);
-    --btn-disabled-color: var(--gray-500);
-    --btn-cart-bg: var(--gray-100);
-    --btn-cart-color: var(--gray-700);
-
-    /* --- Badges --- */
-    --badge-bg: var(--orange);
-    --badge-color: var(--white);
-    --badge-new-bg: #0073cf;
-    --badge-sale-bg: #333333;
-    --badge-hot-bg: var(--orange);
-    --badge-warranty-bg: #555555;
-
-    /* --- UI elements --- */
-    --qty-btn-bg: var(--gray-100);
-    --qty-btn-color: var(--gray-700);
-    --search-btn-bg: var(--orange);
-    --search-btn-color: var(--white);
-    --star-color: var(--color-star);
-
-    --footer-social-bg: rgba(255, 255, 255, 0.08);
-    --footer-social-color: var(--gray-400);
-    --newsletter-icon-bg: var(--orange);
-    --newsletter-icon-color: var(--white);
-    --newsletter-btn-bg: var(--orange);
-    --newsletter-btn-color: var(--white);
-    --newsletter-brand-color: var(--gray-600);
-
-    /* --- Tipografía --- */
-    --font-primary: 'Barlow', Arial, sans-serif;
+    /* ─── TIPOGRAFÍA ───────────────────────────
+       Una sola familia para TODO el sitio.
+       --font-display solo se usa en el logotipo
+       y en el precio principal (efecto de número
+       grande condensado). Todo lo demás: --font.
+    ─────────────────────────────────────────── */
+    --font:         'Barlow', Arial, sans-serif;
     --font-display: 'Barlow Condensed', Arial Narrow, sans-serif;
 
-    /* --- Layout --- */
+    /* ─── TOKENS SEMÁNTICOS — TEXTO ────────────  */
+    --text-primary:   var(--primitive-black);
+    --text-secondary: var(--primitive-gray-600);
+    --text-muted:     var(--primitive-gray-500);
+    --text-light:     var(--primitive-gray-400);
+    --text-inverted:  var(--primitive-white);
+    --text-accent:    var(--primitive-orange);
+    --text-in-stock:  var(--primitive-orange);
+
+    /* Áreas específicas */
+    --text-nav:          var(--primitive-white);
+    --text-top-bar:      var(--primitive-gray-300);
+    --text-footer:       var(--primitive-gray-400);
+    --text-footer-heading: var(--primitive-white);
+
+    /* ─── TOKENS SEMÁNTICOS — FONDOS ───────────  */
+    --bg-body:       var(--primitive-gray-50);
+    --bg-page:       var(--primitive-white);
+    --bg-subtle:     var(--primitive-gray-100);
+    --bg-muted:      var(--primitive-gray-200);
+    --bg-top-bar:    var(--primitive-gray-800);
+    --bg-nav:        #000000;
+    --bg-nav-accent: var(--primitive-orange);
+    --bg-footer:     #1c1c1c;
+    --bg-newsletter: var(--primitive-gray-400);
+
+    /* ─── TOKENS SEMÁNTICOS — BORDES ───────────  */
+    --border-default: var(--primitive-gray-200);
+    --border-input:   var(--primitive-gray-300);
+    --border-active:  var(--primitive-orange);
+    --border-card:    var(--primitive-gray-200);
+    --border-footer:  var(--primitive-white-8);
+    --border-social:  var(--primitive-white-12);
+
+    /* ─── TOKENS SEMÁNTICOS — BOTONES ──────────  */
+    --btn-primary-bg:       var(--primitive-orange);
+    --btn-primary-color:    var(--primitive-white);
+    --btn-primary-hover-bg: var(--primitive-orange-dark);
+
+    --btn-secondary-bg:     transparent;
+    --btn-secondary-color:  var(--primitive-orange);
+    --btn-secondary-border: var(--primitive-orange);
+
+    --btn-disabled-bg:    var(--primitive-gray-200);
+    --btn-disabled-color: var(--primitive-gray-500);
+
+    --btn-cart-bg:    var(--primitive-gray-100);
+    --btn-cart-color: var(--primitive-gray-700);
+
+    /* ─── TOKENS SEMÁNTICOS — BADGES ───────────  */
+    --badge-bg:          var(--primitive-orange);
+    --badge-color:       var(--primitive-white);
+    --badge-new-bg:      var(--primitive-blue);
+    --badge-sale-bg:     var(--primitive-gray-800);
+    --badge-hot-bg:      var(--primitive-orange);
+    --badge-warranty-bg: var(--primitive-gray-600);
+
+    /* ─── TOKENS SEMÁNTICOS — UI MISCELÁNEA ────  */
+    --star-color:              #f5a623;
+    --color-success:           #28a745;
+
+    --qty-btn-bg:    var(--primitive-gray-100);
+    --qty-btn-color: var(--primitive-gray-700);
+
+    --search-btn-bg:    var(--primitive-orange);
+    --search-btn-color: var(--primitive-white);
+
+    --overlay-card: var(--primitive-white-90);  /* quickview / wishlist sobre imagen */
+
+    /* Footer social */
+    --footer-social-bg:    var(--primitive-white-8);
+    --footer-social-color: var(--primitive-gray-400);
+
+    /* Newsletter */
+    --newsletter-icon-bg:    var(--primitive-orange);
+    --newsletter-icon-color: var(--primitive-white);
+    --newsletter-btn-bg:     var(--primitive-orange);
+    --newsletter-btn-color:  var(--primitive-white);
+    --newsletter-brand-color:var(--primitive-gray-600);
+
+    /* ─── LAYOUT ────────────────────────────────  */
     --container: 1200px;
 }
+
 
 /* =============================================
    RESET & BASE
@@ -117,7 +145,7 @@ html {
 }
 
 body {
-    font-family: var(--font-primary);
+    font-family: var(--font);   /* ← única fuente para todo */
     color: var(--text-primary);
     background: var(--bg-body);
     line-height: 1.6;
@@ -128,10 +156,7 @@ a {
     color: inherit;
 }
 
-ul,
-ol {
-    list-style: none;
-}
+ul, ol { list-style: none; }
 
 img {
     display: block;
@@ -142,14 +167,14 @@ button {
     cursor: pointer;
     border: none;
     background: none;
-    font-family: inherit;
+    font-family: var(--font);   /* heredar siempre */
 }
 
 input {
-    font-family: inherit;
+    font-family: var(--font);
 }
 
-/* Accesibilidad: clase para ocultar visualmente pero mantener para lectores de pantalla */
+/* Accesibilidad: ocultar visualmente pero mantener para lectores de pantalla */
 .sr-only {
     position: absolute;
     width: 1px;
@@ -162,6 +187,7 @@ input {
     border-width: 0;
 }
 
+
 /* =============================================
    LAYOUT
    ============================================= */
@@ -170,6 +196,7 @@ input {
     margin: 0 auto;
     padding: 0 20px;
 }
+
 
 /* =============================================
    BLOQUE: top-bar
@@ -198,6 +225,7 @@ input {
     cursor: pointer;
 }
 
+
 /* =============================================
    BLOQUE: site-header
    ============================================= */
@@ -214,20 +242,24 @@ input {
     gap: 12px;
 }
 
+
 /* =============================================
    BLOQUE: site-logo
+   ─ Único lugar donde se usa --font-display
+   ─ para el efecto de marca condensada.
    ============================================= */
 .site-logo {
     font-family: var(--font-display);
     font-size: 30px;
     font-weight: 800;
-    color: var(--black);
+    color: var(--text-primary);
     flex-shrink: 0;
 }
 
 .site-logo__dot {
-    color: var(--orange);
+    color: var(--text-accent);
 }
+
 
 /* =============================================
    BLOQUE: site-search
@@ -249,7 +281,7 @@ input {
     border: none;
     outline: none;
     font-size: 13px;
-    color: var(--gray-700);
+    color: var(--primitive-gray-700);
 }
 
 .site-search__select {
@@ -261,6 +293,7 @@ input {
     outline: none;
     cursor: pointer;
     background: var(--bg-body);
+    font-family: var(--font);
 }
 
 .site-search__btn {
@@ -268,10 +301,9 @@ input {
     color: var(--search-btn-color);
     padding: 0 16px;
     font-size: 14px;
-    border: none;
-    cursor: pointer;
     flex-shrink: 0;
 }
+
 
 /* =============================================
    BLOQUE: header-actions
@@ -283,21 +315,21 @@ input {
     gap: 12px;
     font-size: 13px;
     flex-shrink: 0;
-    color: var(--gray-700);
+    color: var(--primitive-gray-700);
     align-items: center;
 }
 
 .header-actions__link {
-    color: var(--gray-700);
+    color: var(--primitive-gray-700);
 }
 
 .header-actions__divider {
-    color: var(--gray-700);
+    color: var(--primitive-gray-700);
 }
 
 .header-actions__icon {
     font-size: 18px;
-    color: var(--gray-700);
+    color: var(--primitive-gray-700);
 }
 
 .header-actions__badge {
@@ -313,6 +345,7 @@ input {
     justify-content: center;
     padding: 0 3px;
 }
+
 
 /* =============================================
    BLOQUE: category-nav
@@ -385,7 +418,7 @@ input {
 
 .category-nav__contact-icon {
     font-size: 20px;
-    color: var(--orange);
+    color: var(--text-accent);
 }
 
 .category-nav__contact-label {
@@ -401,6 +434,7 @@ input {
     color: var(--text-inverted);
 }
 
+
 /* =============================================
    BLOQUE: page-banner
    ============================================= */
@@ -412,14 +446,15 @@ input {
 }
 
 .page-banner__title {
-    font-family: var(--font-display);
     font-size: clamp(20px, 4vw, 30px);
     font-weight: 800;
     letter-spacing: 0.02em;
     text-transform: uppercase;
     color: var(--text-primary);
     margin-bottom: 6px;
+    /* Sin --font-display: Barlow en weight 800 ya es suficientemente impactante */
 }
+
 
 /* =============================================
    BLOQUE: breadcrumb
@@ -435,21 +470,9 @@ input {
     letter-spacing: 0.06em;
 }
 
-.breadcrumb__item {
-    display: inline;
-}
+.breadcrumb__link       { color: var(--text-muted); }
+.breadcrumb__item--current { color: var(--text-muted); }
 
-.breadcrumb__link {
-    color: var(--text-muted);
-}
-
-.breadcrumb__item--separator {
-    color: var(--text-muted);
-}
-
-.breadcrumb__item--current {
-    color: var(--text-muted);
-}
 
 /* =============================================
    BLOQUE: product-section
@@ -466,13 +489,13 @@ input {
     align-items: flex-start;
 }
 
+
 /* =============================================
    BLOQUE: product-thumbnails
    ============================================= */
 .product-thumbnails {
     display: flex;
     flex-direction: column;
-    flex-wrap: wrap;
     gap: 8px;
     flex: 0 0 80px;
 }
@@ -497,6 +520,7 @@ input {
 .product-thumb--active {
     border-color: var(--border-active);
 }
+
 
 /* =============================================
    BLOQUE: product-main-image
@@ -525,6 +549,7 @@ input {
     border-top: 1px solid var(--bg-subtle);
 }
 
+
 /* =============================================
    BLOQUE: product-info
    ============================================= */
@@ -549,15 +574,8 @@ input {
     color: var(--text-secondary);
 }
 
-.product-info__meta-label {
-    color: var(--text-secondary);
-    font-weight: 400;
-}
-
-.product-info__meta-value {
-    font-weight: 600;
-    color: var(--text-primary);
-}
+.product-info__meta-label { color: var(--text-secondary); font-weight: 400; }
+.product-info__meta-value { font-weight: 600; color: var(--text-primary); }
 
 .product-info__availability {
     font-size: 12.5px;
@@ -592,7 +610,7 @@ input {
 
 .product-info__feature {
     font-size: 12.5px;
-    color: var(--gray-700);
+    color: var(--primitive-gray-700);
     padding-left: 14px;
     position: relative;
 }
@@ -604,9 +622,8 @@ input {
     color: var(--text-muted);
 }
 
-/* =============================================
-   BLOQUE: product-info__sizes (fieldset)
-   ============================================= */
+
+/* ─── Selector de talla ─────────────────────── */
 .product-info__sizes {
     display: flex;
     flex-wrap: wrap;
@@ -622,20 +639,20 @@ input {
     border-radius: 4px;
     font-size: 12px;
     font-weight: 500;
-    color: var(--gray-700);
+    color: var(--primitive-gray-700);
     background: var(--bg-page);
     cursor: pointer;
+    font-family: var(--font);
 }
 
 .product-info__size-btn--active {
     border-color: var(--border-active);
     color: var(--text-accent);
-    background: var(--orange-light);
+    background: var(--primitive-orange-faint);
 }
 
-/* =============================================
-   BLOQUE: product-info__price-block
-   ============================================= */
+
+/* ─── Bloque de precio ──────────────────────── */
 .product-info__price-block {
     border-top: 1px solid var(--bg-subtle);
     padding-top: 12px;
@@ -659,6 +676,8 @@ input {
     font-size: clamp(20px, 4vw, 28px);
     font-weight: 800;
     color: var(--text-primary);
+    /* --font-display solo aquí para el número grande — opcional,
+       si prefieres pureza de fuente única, quita esta línea */
     font-family: var(--font-display);
 }
 
@@ -668,9 +687,8 @@ input {
     text-decoration: line-through;
 }
 
-/* =============================================
-   BLOQUE: product-info__cart-row
-   ============================================= */
+
+/* ─── Fila de carrito ───────────────────────── */
 .product-info__cart-row {
     display: flex;
     flex-wrap: wrap;
@@ -678,6 +696,7 @@ input {
     gap: 10px;
     margin-top: 4px;
 }
+
 
 /* =============================================
    BLOQUE: qty-control
@@ -700,8 +719,6 @@ input {
     display: flex;
     align-items: center;
     justify-content: center;
-    border: none;
-    cursor: pointer;
 }
 
 .qty-control__input {
@@ -714,10 +731,12 @@ input {
     font-size: 14px;
     font-weight: 600;
     outline: none;
+    font-family: var(--font);
 }
 
+
 /* =============================================
-   BLOQUE: btn (botones genéricos reutilizables)
+   BLOQUE: btn
    ============================================= */
 .btn {
     padding: 0 20px;
@@ -725,15 +744,20 @@ input {
     font-size: 13px;
     font-weight: 700;
     border-radius: 4px;
-    border: none;
     cursor: pointer;
     white-space: nowrap;
     flex: 1 1 auto;
+    font-family: var(--font);
 }
 
 .btn--primary {
     background: var(--btn-primary-bg);
     color: var(--btn-primary-color);
+    border: none;
+}
+
+.btn--primary:hover {
+    background: var(--btn-primary-hover-bg);
 }
 
 .btn--secondary {
@@ -741,6 +765,7 @@ input {
     color: var(--btn-secondary-color);
     border: 1.5px solid var(--btn-secondary-border);
 }
+
 
 /* =============================================
    BLOQUE: product-tabs
@@ -763,11 +788,10 @@ input {
     font-size: 13.5px;
     font-weight: 600;
     color: var(--text-muted);
-    border: none;
-    background: none;
     border-bottom: 2px solid transparent;
     margin-bottom: -1px;
     cursor: pointer;
+    font-family: var(--font);
 }
 
 .product-tabs__btn--active {
@@ -791,6 +815,7 @@ input {
     text-decoration: underline;
 }
 
+
 /* =============================================
    BLOQUE: related-products
    ============================================= */
@@ -806,6 +831,7 @@ input {
     margin-bottom: 28px;
 }
 
+
 /* =============================================
    BLOQUE: product-grid
    ============================================= */
@@ -815,6 +841,7 @@ input {
     gap: 16px;
     justify-content: center;
 }
+
 
 /* =============================================
    BLOQUE: product-card
@@ -849,25 +876,13 @@ input {
     text-transform: uppercase;
     padding: 3px 8px;
     border-radius: 3px;
-    color: var(--white);
+    color: var(--badge-color);
 }
 
-.product-card__badge--new {
-    background: var(--badge-new-bg);
-}
-
-.product-card__badge--sale {
-    background: var(--badge-sale-bg);
-}
-
-.product-card__badge--hot {
-    background: var(--badge-hot-bg);
-}
-
-.product-card__badge--warranty {
-    background: var(--badge-warranty-bg);
-    font-size: 8px;
-}
+.product-card__badge--new      { background: var(--badge-new-bg); }
+.product-card__badge--sale     { background: var(--badge-sale-bg); }
+.product-card__badge--hot      { background: var(--badge-hot-bg); }
+.product-card__badge--warranty { background: var(--badge-warranty-bg); font-size: 8px; }
 
 .product-card__wishlist {
     position: absolute;
@@ -875,7 +890,7 @@ input {
     right: 10px;
     width: 28px;
     height: 28px;
-    background: rgba(255, 255, 255, 0.9);
+    background: var(--overlay-card);
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -883,29 +898,27 @@ input {
     font-size: 13px;
     color: var(--text-light);
     cursor: pointer;
-    border: none;
 }
 
 .product-card__quickview {
     position: absolute;
     bottom: 8px;
     left: 8px;
-    background: rgba(255, 255, 255, 0.9);
-    border: none;
+    background: var(--overlay-card);
     border-radius: 3px;
     font-size: 11px;
     font-weight: 600;
     padding: 4px 10px;
     cursor: pointer;
-    color: var(--gray-700);
+    color: var(--primitive-gray-700);
+    font-family: var(--font);
 }
 
 .product-card__expand {
     position: absolute;
     bottom: 8px;
     right: 8px;
-    background: rgba(255, 255, 255, 0.9);
-    border: none;
+    background: var(--overlay-card);
     border-radius: 3px;
     font-size: 14px;
     width: 26px;
@@ -914,7 +927,7 @@ input {
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    color: var(--gray-700);
+    color: var(--primitive-gray-700);
 }
 
 .product-card__actions {
@@ -926,7 +939,6 @@ input {
     width: 100%;
     padding: 9px;
     border-radius: 4px;
-    border: none;
     background: var(--btn-cart-bg);
     color: var(--btn-cart-color);
     font-size: 12px;
@@ -936,6 +948,7 @@ input {
     align-items: center;
     justify-content: center;
     gap: 6px;
+    font-family: var(--font);
 }
 
 .product-card__add-btn--disabled {
@@ -974,6 +987,7 @@ input {
     color: var(--text-light);
     text-decoration: line-through;
 }
+
 
 /* =============================================
    BLOQUE: newsletter
@@ -1042,19 +1056,20 @@ input {
     outline: none;
     font-size: 13px;
     color: var(--text-secondary);
+    font-family: var(--font);
 }
 
 .newsletter__btn {
     background: var(--newsletter-btn-bg);
     color: var(--newsletter-btn-color);
     padding: 0 20px;
-    border: none;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.06em;
     cursor: pointer;
     white-space: nowrap;
     flex-shrink: 0;
+    font-family: var(--font);
 }
 
 .newsletter__brand {
@@ -1065,6 +1080,7 @@ input {
     font-style: italic;
     flex-shrink: 0;
 }
+
 
 /* =============================================
    BLOQUE: site-footer
@@ -1169,7 +1185,7 @@ input {
     gap: 12px;
     padding-top: 20px;
     font-size: 12px;
-    color: var(--gray-600);
+    color: var(--primitive-gray-600);
     text-align: center;
 }
 
@@ -1188,6 +1204,145 @@ input {
 }
 
 .site-footer__copyright {
-    color: var(--gray-600);
+    color: var(--primitive-gray-600);
     font-size: 12px;
+}
+
+
+/* =============================================
+   RESPONSIVE: MOBILE (max-width: 768px)
+   ============================================= */
+@media (max-width: 768px) {
+
+    .site-header {
+        padding: 10px 0;
+    }
+
+    .site-header__inner {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    /* ── SEARCH ── */
+    search.site-search,
+    .site-search {
+        display: flex;
+        align-items: stretch;
+        height: 42px;
+        min-height: 42px;
+        max-height: 42px;
+        overflow: hidden;
+        border-radius: 4px;
+        flex: 0 0 42px;      /* ← evita que el flex-column lo estire */
+    }
+
+    .site-search__input {
+        flex: 1 1 0;
+        min-width: 0;
+        height: 42px;
+        padding: 0 10px;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+
+    .site-search__select {
+        flex: 0 0 auto;
+        height: 42px;
+        padding: 0 8px;
+        font-size: 12px;
+        border-left: 1px solid var(--border-input);
+        border-right: 1px solid var(--border-input);
+        box-sizing: border-box;
+    }
+
+    .site-search__btn {
+        flex: 0 0 42px;
+        height: 42px;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        box-sizing: border-box;
+    }
+
+    .header-actions {
+        margin-left: 0;
+        justify-content: space-between;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .category-nav__inner {
+        flex-direction: column;
+    }
+
+    .category-nav__menu {
+        overflow-x: auto;
+        white-space: nowrap;
+        padding: 5px 0;
+    }
+
+    .category-nav__contact {
+        margin-left: 0;
+        border-top: 1px solid var(--primitive-gray-800);
+        width: 100%;
+        justify-content: center;
+    }
+
+    .product-layout {
+        flex-direction: column;
+    }
+
+    .product-thumbnails {
+        flex-direction: row;
+        order: 2;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .product-main-image {
+        order: 1;
+        width: 100%;
+    }
+
+    .product-info {
+        order: 3;
+        width: 100%;
+    }
+
+    .product-info__cart-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .qty-control {
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .newsletter__inner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .newsletter__text {
+        flex-direction: column;
+    }
+
+    .site-footer__grid {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .site-footer__social {
+        justify-content: center;
+    }
 }
